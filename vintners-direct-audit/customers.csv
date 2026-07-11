@@ -1,0 +1,51 @@
+customer_id,first_name,last_name,email,state,birth_date,signup_date,club_tier,referral_source
+1001,Aaron,Reyes,aaron.reyes@example.com,NC,1993-01-24,2024-10-08,Silver,Web Search
+1002,Maria,Cole,maria.cole@example.com,OR,1994-11-24,2025-07-12,Silver,Wine Fair
+1003,James,Park,james.park@example.com,FL,1998-01-03,2024-08-11,Silver,Wine Fair
+1004,Lena,Nash,lena.nash@example.com,MA,1999-09-07,2025-10-27,,Wine Fair
+1005,Carlos,Vega,carlos.vega@example.com,FL,1986-08-19,2024-10-11,,
+1006,Priya,Shah,priya.shah@example.com,OR,1956-07-11,2024-10-11,Silver,Web Search
+1007,Tom,Ruiz,tom.ruiz@example.com,VA,1994-02-13,2024-04-09,Gold,
+1008,Nina,Bell,nina.bell@example.com,VA,1962-05-26,2024-02-14,,Instagram
+1009,Raj,Kaur,raj.kaur@example.com,CO,1993-07-03,2025-07-19,Gold,
+1010,Kim,Yates,kim.yates@example.com,NC,1961-06-19,2024-07-15,,Tasting Room
+1011,Sam,Frost,sam.frost@example.com,CA,1958-04-25,2024-10-23,Silver,
+1012,Beth,Lowe,beth.lowe@example.com,NY,1994-07-09,2025-04-09,,
+1013,Omar,Diaz,omar.diaz@example.com,,1990-06-12,2024-08-02,,Friend Referral
+1014,Ivy,Ford,ivy.ford@example.com,MI,1957-11-03,2025-09-15,,Web Search
+1015,Paul,Katz,paul.katz@example.com,CO,1954-04-06,2025-04-18,Gold,Friend Referral
+1016,Rosa,Mora,rosa.mora@example.com,NC,1956-09-08,2025-12-02,Gold,
+1017,Dan,Webb,dan.webb@example.com,CA,1986-01-26,2024-11-19,Gold,Friend Referral
+1018,Elle,Chan,elle.chan@example.com,WA,1987-10-23,2024-11-18,Silver,Newsletter
+1019,Wei,Hunt,wei.hunt@example.com,IL,2009-04-12,2024-05-26,Gold,Web Search
+1020,Jack,Boyd,jack.boyd@example.com,NY,1965-09-09,2025-08-21,Gold,Wine Fair
+1021,Ana,Cruz,ana.cruz@example.com,FL,1977-04-05,2025-06-05,Gold,Tasting Room
+1022,Leo,Dean,leo.dean@example.com,CA,1993-03-21,2026-06-01,,Instagram
+1023,Mia,Fisk,mia.fisk@example.com,MA,1996-07-13,2025-09-02,Gold,Wine Fair
+1024,Ben,Gray,ben.gray@example.com,TX,1965-01-22,2024-04-27,,Wine Fair
+1025,Zoe,Hale,zoe.hale@example.com,TX,1959-06-04,2024-10-27,Gold,Web Search
+1026,Hugo,Ives,hugo.ives@example.com,IL,2000-12-24,2024-09-26,Platinum,
+1027,Faye,Jung,faye.jung@example.com,OR,1968-02-28,2025-10-02,Gold,
+1028,Cole,Kidd,cole.kidd@example.com,,1968-10-07,2024-06-05,Gold,
+1029,Ruby,Lamb,ruby.lamb@example.com,OR,1966-09-01,2025-09-05,Gold,Instagram
+1030,Neil,Munn,neil.munn@example.com,CA,1993-06-27,2024-11-10,Silver,Tasting Room
+1031,Tess,Otis,tess.otis@example.com,NY,1964-02-03,2025-05-12,Silver,
+1032,Kurt,Pace,kurt.pace@example.com,CO,1992-03-22,2025-05-01,Platinum,Web Search
+1033,Lily,Quon,lily.quon@example.com,TX,1899-07-03,2024-08-04,Platinum,
+1034,Marc,Rowe,marc.rowe@example.com,MI,1956-04-23,2024-11-15,Gold,Newsletter
+1035,June,Sims,june.sims@example.com,NC,1977-08-17,2025-04-07,Silver,Web Search
+1036,Seth,Toth,seth.toth@example.com,NY,1996-06-01,2025-08-25,Platinum,Web Search
+1037,Gwen,Vann,gwen.vann@example.com,MA,1986-01-03,2025-10-08,,Web Search
+1038,Rex,Wolf,rex.wolf@example.com,WA,1998-06-03,2025-06-10,Silver,Friend Referral
+1039,Nora,York,nora.york@example.com,NC,1969-04-18,2024-05-15,,Wine Fair
+1040,Vic,Zane,vic.zane@example.com,MA,1970-04-26,2025-04-29,Gold,Web Search
+1041,Pam,Abel,pam.abel@example.com,WA,1994-11-14,2024-12-28,Gold,Instagram
+1042,Tom,Ruiz,tom.ruiz@example.com,VA,1994-02-13,2025-04-18,Gold,
+1043,Sol,Cass,sol.cass@example.com,CA,1975-12-11,2024-04-21,Silver,Web Search
+1044,Ida,Dole,ida.dole@example.com,NY,1966-08-05,2025-03-08,Silver,Friend Referral
+1045,Max,Egan,max.egan@example.com,IL,1985-02-15,2025-07-17,Silver,Tasting Room
+1046,Bea,Falk,bea.falk@example.com,NC,1966-01-03,2024-08-30,Silver,Instagram
+1047,Guy,Gill,guy.gill@example.com,IL,1970-04-28,2025-02-14,Silver,Web Search
+1048,Uma,Hobb,uma.hobb@example.com,FL,2000-07-09,2025-04-10,Gold,Instagram
+1049,Ned,Iyer,ned.iyer@example.com,MI,1954-09-22,2025-05-13,Silver,Web Search
+1050,Joy,Jost,joy.jost@example.com,TX,1987-01-19,2025-07-09,Silver,Newsletter

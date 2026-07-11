@@ -1,0 +1,31 @@
+product_id,wine_name,varietal,category,vintage,price,inventory_qty
+201,Ridgecrest Cabernet Sauvignon,Cabernet Sauvignon,Red,2022,120.00,514
+202,Oakhaven Brut Sparkling,Brut Sparkling,Sparkling,2018,24.00,190
+203,Two Rivers Chardonnay,Chardonnay,White,2018,40.00,413
+204,Two Rivers Chardonnay,Chardonnay,red,2019,22.00,83
+205,Two Rivers Zinfandel,Zinfandel,Red,2022,55.00,267
+206,Blue Heron Merlot,Merlot,Red,2019,45.00,405
+207,Cedar Bench Pinot Noir,Pinot Noir,Red,2021,55.00,74
+208,Sunridge Cabernet Sauvignon,Cabernet Sauvignon,Red,2022,28.00,75
+209,Vermont Hollow Brut Sparkling,Brut Sparkling,Sparkling,2022,45.00,135
+210,Stonefield Syrah,Syrah,white,2019,60.00,291
+211,Sunridge Pinot Noir,Pinot Noir,Red,2022,48.00,541
+212,Cellar 33 Cabernet Sauvignon,Cabernet Sauvignon,Red,2020,28.00,137
+213,Stonefield Sauvignon Blanc,Sauvignon Blanc,White,2018,30.00,278
+214,Two Rivers Sauvignon Blanc,Sauvignon Blanc,White,2019,55.00,208
+215,Cedar Bench Malbec,Malbec,Red,2022,120.00,257
+216,Stonefield Cabernet Sauvignon,Cabernet Sauvignon,Red,2023,85.00,283
+217,Ridgecrest Cabernet Sauvignon,Cabernet Sauvignon,RED,2020,30.00,268
+218,Sunridge Pinot Noir,Pinot Noir,Red,2022,85.00,574
+219,Stonefield Cabernet Sauvignon,Cabernet Sauvignon,Red,2018,30.00,558
+220,Blue Heron Cabernet Sauvignon,Cabernet Sauvignon,Red,2022,30.00,440
+221,Ridgecrest Pinot Noir,Pinot Noir,Red,2020,60.00,40
+222,Vermont Hollow Syrah,Syrah,Red,2023,40.00,105
+223,Cellar 33 Syrah,Syrah,Red,2021,30.00,242
+224,Oakhaven Pinot Noir,Pinot Noir,Red,2021,18.00,183
+225,Blue Heron Viognier,Viognier,White,2021,40.00,273
+226,Stonefield Pinot Noir,Pinot Noir,Red,2021,22.00,481
+227,Vermont Hollow Merlot,Merlot,Red,2021,60.00,312
+228,Vermont Hollow Merlot,Merlot,Red,2018,36.00,408
+229,Cedar Bench Syrah,Syrah,Red,2018,45.00,359
+230,Cellar 33 Malbec,Malbec,Red,2021,55.00,28
