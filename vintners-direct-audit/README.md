@@ -1,10 +1,10 @@
 # Vintners Direct: DTC Wine Club Data-Quality Audit & Analytics
 
-A raw four-table export from a direct-to-consumer wine club, profiled, audited, and analyzed in PostgreSQL. The operations team suspected the data had problems; the audit confirmed nine distinct issue classes, quantified their impact, and reconciled the revenue numbers around them.
+**Synthetic dataset.** Vintners Direct is not a real company. The four tables below were generated for this exercise with defects deliberately built into them. No client, employer, or customer data appears anywhere in this repository.
+
+A four-table export modeled on a direct-to-consumer wine club, profiled, audited, and analyzed in PostgreSQL. The exercise is to come to it cold, find what is wrong, quantify what each problem costs downstream, and reconcile the revenue numbers around it. The audit turned up nine distinct issue classes.
 
 ## The data
-
-Synthetic dataset, four CSVs:
 
 | Table | Rows | Contents |
 |---|---|---|
@@ -31,7 +31,7 @@ Full detail and downstream consequences in [findings.md](findings.md).
 | F8 | Category case variants split GROUP BY results | Red / red / RED |
 | F9 | Blank club tier breaks segment reporting | 8 customers |
 
-The audit findings feed directly into the analytics: the future-dated order creates a phantom month in the revenue time series, the orphaned order explains a $192 reconciliation gap between order-level and customer-level revenue, and the duplicate customer is documented against every per-customer metric.
+The findings feed straight into the analytics. The future-dated order creates a phantom month in the revenue time series. The orphaned order explains a $192 reconciliation gap between order-level and customer-level revenue. The duplicate customer is documented against every per-customer metric, because a number that double-counts one person is worse than a number nobody trusts.
 
 ## Techniques
 
@@ -45,4 +45,4 @@ Multi-table joins, aggregation with grouping-grain control, CTEs, anti-joins (`N
 
 ## How to run
 
-Load the four CSVs into PostgreSQL (or SQLite/DuckDB; the few Postgres-specific expressions are `extract`, `to_char`, and `::numeric` casts), then run `queries.sql` top to bottom.
+Load the four CSVs into PostgreSQL, then run `queries.sql` top to bottom. SQLite and DuckDB also work; the only Postgres-specific expressions are `extract`, `to_char`, and `::numeric` casts.
